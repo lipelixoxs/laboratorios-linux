@@ -1,20 +1,34 @@
-# Laboratórios de sistemas operacionais
+# Laboratórios de sistemas operacionais | Windows e Linux
 
-Registro de temas estudados nas disciplinas Sistemas Operacionais 1 e 2 do IFMS. Os materiais de origem incluem atividades práticas sobre dual boot, partições, montagem de volumes, swap e permissões.
+[![CI](https://github.com/lipelixoxs/laboratorios-linux/actions/workflows/ci.yml/badge.svg)](https://github.com/lipelixoxs/laboratorios-linux/actions/workflows/ci.yml)
 
-| Tema | Conceito |
+Registro técnico das disciplinas Sistemas Operacionais 1 e 2 do curso Técnico em Informática do IFMS. O foco é administração de sistemas, armazenamento e virtualização.
+
+## Práticas documentadas
+
+| Tema | Evidência ou documentação |
 | --- | --- |
-| Dual boot | GRUB, gerenciador de inicialização e partição compartilhada |
-| Armazenamento | Partições MBR, sistemas de arquivos e montagem permanente |
-| Administração | Usuários, grupos, propriedade e permissões |
-| Memória | Área de swap e verificação de uso |
+| Inicialização e dual boot | [Windows 7 e 8.1 e partição /home](docs/inicializacao.md) |
+| Discos, partições e montagem | [Volumes montados e persistência](docs/armazenamento.md) |
+| Memória virtual | [Swap de 4 GiB](docs/memoria.md) |
+| Usuários, grupos e permissões | [Administração de acesso](docs/permissoes.md) |
 
-## Script complementar
+### Evidências originais
 
-scripts/diagnostico.sh foi elaborado para este portfólio, inspirado nesses temas; não é um script original das aulas. Ele realiza somente consultas e não modifica discos, permissões ou arquivos de configuração.
+Capturas selecionadas das atividades de laboratório, recortadas para retirar elementos do desktop e identificadores locais. Não são imagens simuladas.
+
+![Menu de inicialização Windows](docs/evidencias/windows-dual-boot.png)
+
+![Saída de verificação de swap](docs/evidencias/swap-4g.png)
+
+## Reprodução segura
+
+O script complementar scripts/diagnostico.sh realiza consultas de sistema, discos, montagens, swap e identidade. Foi elaborado durante a organização do portfólio, não é uma atividade original da disciplina.
 
     bash scripts/diagnostico.sh
 
-Execute em uma VM Linux. A saída pode incluir identificadores locais: não publique logs sem revisão.
+A CI verifica a sintaxe e executa o diagnóstico em um ambiente Linux descartável. As práticas antigas de Windows e Linux são exemplos históricos; não se recomenda instalar sistemas sem suporte em máquinas de produção. Use uma VM isolada para testes.
 
-Para estudar partições e montagem, use exclusivamente discos virtuais descartáveis. Os comandos de particionamento e os materiais avaliativos originais não são distribuídos. Sistemas antigos abordados nas aulas são exemplos históricos, não recomendações de uso atual.
+## English summary
+
+Academic operating-systems lab documentation covering dual boot, virtual machines, partitions, mounted filesystems, swap and access control. Selected screenshots are cropped original evidence. The diagnostic script is a supplementary portfolio example.
